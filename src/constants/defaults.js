@@ -1,0 +1,143 @@
+// This file contains default data and constants used across the library management system and stored in local storage.
+
+export const FINE_PER_DAY = 10; // Rs 10 per day fine for late returns
+
+export const DEFAULT_USERS = [
+  {
+    id: 1,
+    name: "Library Admin",
+    username: "admin",
+    password: "admin123",
+    role: "Admin",
+  },
+  {
+    id: 2,
+    name: "Anirudh",
+    username: "user",
+    password: "user123",
+    role: "User",
+  }
+];
+
+export const DEFAULT_BOOKS = [
+  {
+    id: 1,
+    bookName: "The Great Gatsby",
+    authorName: "F. Scott Fitzgerald",
+    category: "Fiction",
+    serialNumber: "BK001",
+    status: "Available",
+  },
+  {
+    id: 2,
+    bookName: "To Kill a Mockingbird",
+    authorName: "Harper Lee",
+    category: "Fiction",
+    serialNumber: "BK002",
+    status: "Available",
+  },
+  {
+    id: 3,
+    bookName: "1984",
+    authorName: "George Orwell",
+    category: "Dystopian",
+    serialNumber: "BK003",
+    status: "Available",
+  },
+  {
+    id: 4,
+    bookName: "Pride and Prejudice",
+    authorName: "Jane Austen",
+    category: "Romance",
+    serialNumber: "BK004",
+    status: "Available",
+  },
+  {
+    id: 5,
+    bookName: "The Hobbit",
+    authorName: "J.R.R. Tolkien",
+    category: "Fantasy",
+    serialNumber: "BK005",
+    status: "Available",
+  },
+  {
+    id: 6,
+    bookName: "Harry Potter and the Sorcerer's Stone",
+    authorName: "J.K. Rowling",
+    category: "Fantasy",
+    serialNumber: "BK006",
+    status: "Available",
+  },
+  {
+    id: 7,
+    bookName: "The Catcher in the Rye",
+    authorName: "J.D. Salinger",
+    category: "Fiction",
+    serialNumber: "BK007",
+    status: "Available",
+  },
+  {
+    id: 8,
+    bookName: "The Alchemist",
+    authorName: "Paulo Coelho",
+    category: "Philosophy",
+    serialNumber: "BK008",
+    status: "Available",
+  },
+  {
+    id: 9,
+    bookName: "Atomic Habits",
+    authorName: "James Clear",
+    category: "Self-help",
+    serialNumber: "BK009",
+    status: "Available",
+  },
+  {
+    id: 10,
+    bookName: "Rich Dad Poor Dad",
+    authorName: "Robert Kiyosaki",
+    category: "Finance",
+    serialNumber: "BK010",
+    status: "Available",
+  },
+  {
+    id: 11,
+    bookName: "Think and Grow Rich",
+    authorName: "Napoleon Hill",
+    category: "Self-help",
+    serialNumber: "BK011",
+    status: "Available",
+  },
+  {
+    id: 12,
+    bookName: "Sapiens",
+    authorName: "Yuval Noah Harari",
+    category: "History",
+    serialNumber: "BK012",
+    status: "Available",
+  },
+  {
+    id: 13,
+    bookName: "The Psychology of Money",
+    authorName: "Morgan Housel",
+    category: "Finance",
+    serialNumber: "BK013",
+    status: "Available",
+  },
+  {
+    id: 14,
+    bookName: "The Subtle Art of Not Giving a F*ck",
+    authorName: "Mark Manson",
+    category: "Self-help",
+    serialNumber: "BK014",
+    status: "Available",
+  },
+  {
+    id: 15,
+    bookName: "Clean Code",
+    authorName: "Robert C. Martin",
+    category: "Programming",
+    serialNumber: "BK015",
+    status: "Available",
+  },
+];

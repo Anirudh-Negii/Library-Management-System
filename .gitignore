@@ -1,0 +1,12 @@
+# ----------------------------
+# Project: Library Management System 
+# ----------------------------
+
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+
+# Runtime logs
+*.log
