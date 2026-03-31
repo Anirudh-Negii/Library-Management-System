@@ -135,6 +135,15 @@ The system is implemented entirely on the frontend using **localStorage as a sim
 * Checkbox → boolean logic
 
 ---
+## 📸 Screenshots
+
+![Dashboard](./screenshots/dashboard-admin.png)
+![Maintenance](./screenshots/maintenance-module.png)
+![Issue Book](./screenshots/issue-book-form.png)
+![User Management](./screenshots/user-management-form.png)
+![Reports](./screenshots/reports-book-availability.png)
+
+---
 
 ## 📁 Project Structure
 
